@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Tech Fest 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-indigo-600 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold">TechFest 2026</h1>
+      <div class="space-x-4">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#register">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-white text-center py-20">
+    <h2 class="text-4xl font-bold mb-4">College Tech Fest 2026</h2>
+    <p class="text-lg mb-2">Innovate • Code • Compete</p>
+    <p class="font-semibold">📅 20 March 2026 | 📍 College Campus</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold mb-4">About Event</h2>
+    <p>
+      TechFest 2026 is a college-level technical event featuring competitions,
+      workshops, and expert talks to enhance student skills.
+    </p>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="bg-gray-200 py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-6">Event Schedule</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-4 rounded shadow">10:00 AM – Inauguration</div>
+        <div class="bg-white p-4 rounded shadow">12:00 PM – Coding Contest</div>
+        <div class="bg-white p-4 rounded shadow">3:00 PM – Workshop</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlights" class="container mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold mb-6">Event Highlights</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-4 rounded shadow">🏆 Exciting Prizes</div>
+      <div class="bg-white p-4 rounded shadow">💡 Workshops</div>
+      <div class="bg-white p-4 rounded shadow">🎤 Expert Talks</div>
+      <div class="bg-white p-4 rounded shadow">👩‍💻 Coding Challenges</div>
+    </div>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="register" class="bg-indigo-600 py-16 text-white">
+    <div class="container mx-auto px-4 max-w-lg">
+      <h2 class="text-3xl font-bold mb-6 text-center">Event Registration</h2>
+
+      <form action="https://formsubmit.co/YOUR_EMAIL@gmail.com" method="POST" class="bg-white text-gray-800 p-6 rounded shadow">
+        
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="thankyou.html">
+
+        <label class="block mb-2 font-semibold">Full Name</label>
+        <input type="text" name="name" required class="w-full p-2 border rounded mb-4">
+
+        <label class="block mb-2 font-semibold">Email</label>
+        <input type="email" name="email" required class="w-full p-2 border rounded mb-4">
+
+        <label class="block mb-2 font-semibold">Phone Number</label>
+        <input type="tel" name="phone" required class="w-full p-2 border rounded mb-4">
+
+        <label class="block mb-2 font-semibold">College Name</label>
+        <input type="text" name="college" required class="w-full p-2 border rounded mb-4">
+
+        <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+          Register Now
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center p-4">
+    © 2026 College Tech Fest
+  </footer>
+
+</body>
+</html>
